@@ -1,9 +1,9 @@
 {
   "source": "burgerportaal-mendix",
   "url": "https://21burgerportaal.mendixcloud.com",
-  "updated": "2026-12-07T13:22:19.039748+01:00",
+  "updated": "2026-12-08T14:48:01.777091+01:00",
   "timezone": "Europe/Amsterdam",
   "containers": 608,
   "with_sensor": 599,
-  "avg_vulgraad": 24.8
+  "avg_vulgraad": 21.6
 }
